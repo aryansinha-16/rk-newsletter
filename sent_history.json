@@ -1,19 +1,5 @@
 [
   {
-    "date": "2026-06-21",
-    "company": "Flipkart",
-    "title": "Flipkart creator event viral influencer clash demonstrates platform creator economy traction",
-    "url": "",
-    "key": "clash creator demonstrates economy event flipkart influencer platform traction viral"
-  },
-  {
-    "date": "2026-06-21",
-    "company": "Myntra",
-    "title": "Myntra EORS 30 percent YoY surge first-time shoppers strong D2C brand performance",
-    "url": "",
-    "key": "brand eors first myntra percent performance shoppers strong surge time"
-  },
-  {
     "date": "2026-06-25",
     "title": "Amazon CEO Andy Jassy visits India; co-announces quick commerce scale-up plans for over 300 cities",
     "url": "https://www.thehindu.com/business/Industry/amazon-ceo-andy-jassy-visits-india-co-announces-quick-commerce-amazon-now-scale-up-plans/article71142247.ece/amp/",
@@ -4023,5 +4009,19 @@
     "url": "https://www.techinasia.com/cars24-spins-ai-unit-scaling-beyond-itself",
     "key": "cars24 challenge emerges scaling spins unit",
     "company": "Cars24"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Excluding Thyrocare, PharmEasy parent targets profitability by Sep '27: CEO",
+    "url": "https://www.business-standard.com/companies/news/excluding-thyrocare-pharmeasy-parent-targets-profitability-by-sep-27-ceo-126121801493_1.html",
+    "key": "excluding parent pharmeasy profitability targets thyrocare",
+    "company": "PharmEasy"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Nike Might Need India Focus to Succeed More Than It Realised After Deepening Sales Slump",
+    "url": "https://www.sportscapemagazine.com/blog/nike-india-succeed-deepening-sales-slump",
+    "key": "after deepening focus india might more need nike realised sales slump succeed than",
+    "company": "Nike India"
   }
 ]
