@@ -1,3 +1,25 @@
+# ⭐ RADAR FORMAT (since 1 Jan 2027): read this first
+
+The newsletter is now a "radar" (Sonal's 18-Dec-2026 requirement). Everything
+below this section about the old company-list format, Serper and Haiku is HISTORY.
+
+- `main.py` only picks the edition; the pipeline is `radar.py`.
+- `radar.py`, `sources.py`, `radar_render.py` are IDENTICAL in the RK and
+  Westbury repos: change them in both.
+- Flow: Google News RSS + feeds (7 days, filtered against the 180-day
+  `sent_history.json`) -> one Claude call (`claude-sonnet-5-5`, env
+  `RADAR_MODEL`) with web search (max 12) and a strict `submit_edition` tool ->
+  code keeps only harvested or searched links -> `radar_render.py` -> send ->
+  `history.save_history`.
+- Each item has 4 lines: What happened / What it means / What to do / How sure.
+  Also a brief, "Dates coming up" and "Left out today". No "quiet today" table.
+- "Dates coming up" comes from `DATES` in `sources.py`. Add new deadlines there
+  by hand; past dates drop off automatically.
+- Test: `TEST_TO=you@x python main.py` sends only to that address, with "[TEST]"
+  in the subject and no history save. `RADAR_DRY_RUN=1` sends nothing.
+- Cost: about $0.8-0.9 per edition (mostly web-search input tokens).
+- `SERPER_API_KEY` is no longer used.
+
 # RK Newsletter — Project Context
 
 ## What this is
